@@ -1,7 +1,7 @@
 # Game-Compatibility-Pro
 Verificador de compatibilidade de hardware integrado com API da steam. Desenvolvido totalmente em python com interface moderna.
 
-Olá! Este é o **Game-Compatibility-Pro**, o meu primeiro projeto oficial no mundo da programação. Sou iniciante e desenvolvi esta ferramenta em cerca de **2 meses**, unindo o meu aprendizado de Python com a minha paixão por hardware e jogos.
+Olá! Este é o **Game-Compatibility-Pro**, o meu primeiro projeto oficial no mundo da programação. Sou iniciante e desenvolvi esta ferramenta em cerca de **3 meses**, unindo o meu aprendizado de Python com a minha paixão por hardware e jogos.
 
 ## O que ele faz?
 O programa ajuda a verificar se o seu PC aguenta rodar qualquer jogo da Steam. 
