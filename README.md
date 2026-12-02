@@ -23,5 +23,11 @@ O programa ajuda a verificar se o seu PC aguenta rodar qualquer jogo da Steam.
 
 * **Disponível como Executável:** Você pode baixar a versão pronta para uso (.exe) na seção de **Releases** à direita, sem precisar instalar o Python!
 
+* Aviso sobre o Windows Defender / SmartScreen
+
+Como este é um projeto independente e o executável (.exe) foi empacotado a partir do código Python sem um certificado comercial de assinatura digital, o Windows pode exibir um alerta de segurança ("O Windows protegeu o computador" ou falso positivo do antivírus) na primeira execução.
+
+Todo o código-fonte está aberto neste repositório para auditoria. Se preferir, você também pode executar o programa diretamente pelo código Python seguindo as instruções abaixo.
+
 ---
 *Por ser o meu primeiro projeto, estou muito feliz com o resultado! Aceito sugestões de quem quiser ajudar a melhorar o código.*
